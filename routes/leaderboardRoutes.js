@@ -4,7 +4,7 @@ const router = express.Router();
 
 const {
   getLeaderboard
-} = require("../controllers/leaderboardController");
+} = require("../controllers/leaderBoardController");
 
 const protect = require("../middleware/authMiddleware");
 
