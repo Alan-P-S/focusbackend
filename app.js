@@ -9,7 +9,7 @@ const { sequelize } = require("./models");
 const app = express();
 
 app.use(cors({
-  origin: "http://localhost:5500", // Change to your frontend URL
+  origin: "https://letfoucs.netlify.app", // Change to your frontend URL
   credentials: true
 }));
 
