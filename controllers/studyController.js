@@ -74,6 +74,7 @@ exports.createSession = async (req, res) => {
       startTime: start,
       endTime: end,
       durationSeconds: duration,
+      smileCount:smileCount,
 
       // Always use the authenticated user's ID
       userId: req.user.userId
