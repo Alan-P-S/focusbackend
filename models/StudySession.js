@@ -15,6 +15,11 @@ module.exports = (sequelize) => {
       allowNull: false
     },
 
+    smileCount: {
+      type: DataTypes.INTEGER,
+      allowNull: false
+    },
+
     mode: {
       type: DataTypes.ENUM(
         "Pomodoro",
