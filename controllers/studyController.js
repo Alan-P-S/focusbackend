@@ -10,6 +10,7 @@ exports.createSession = async (req, res) => {
       mode,
       startTime,
       endTime,
+      smileCount,
       durationSeconds
     } = req.body;
 
